@@ -10,7 +10,7 @@
 - Ich brauche Texte zum Füllen.
 - Falls du etwas an der Struktur der Website ändern möchtest, sag mir genau was.
 
-## Website beareiten:
+## Website bearbeiten:
 - Man könnte zwar auch in GitHub arbeiten, aber das funktioniert nicht besonders gut.
 - Ich verwende die Software "Visual Studio Code".
 - Ich verwende außerdem die Funktionen von "Bootstrap" im html Code.
