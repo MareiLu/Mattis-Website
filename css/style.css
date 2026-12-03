@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wdth,wght@6..144,112.5,1..1000&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+/*Variablen*/
+:root {
+    --primary-color: #1f4e79;
+    --background-color: white;
+    --accent-color: whitesmoke;
+}
+
+/*Allgemein*/
+body {
+    font-family: "Google Sans", sans-serif;
+    line-height: 25px;
+    background-color: var(--background-color);
+}
+
+h1, h2, h3 {
+    font-family: "Google Sans Flex", sans-serif; 
+    font-weight: 600;
+}
+
+/*Header Weißer Balken*/
+.top-header {
+    background-color: var(--background-color);
+    padding: 10px 0;
+}
+
+.logo {
+    height: 90px;
+    width: auto;
+    display: block;
+}
+
+.contact-info {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+}
+
+.contact-icon {
+    color: var(--primary-color);
+    font-size: 1.3rem;
+    margin-right: 8px;
+    margin-top: 3px;
+}
+
+.contact-title {
+    color: var(--primary-color);
+}
+
+/*Header Navbar*/
+.main-navbar {
+    background-color:var(--primary-color);
+    color: white;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.main-navbar .nav-link {
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+}
+
+.navbar-nav .nav-link:hover { color: var(--accent-color); }
+
+.navbar-toggler i {color: white;}
+
+    /*Mega Dropdown*/
+    .mega-dropdown { position: static; } /* Das Dropdown geht über nahezu die gesamte Breite der Website. */ 
+    
+    .mega-menu { 
+        
+        left: 0; 
+        right: 0; 
+        margin-top: 0; 
+        padding: 35px 0; 
+        border: none; 
+        border-radius: 0; 
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08); 
+    }
+
+    .mega-title { 
+        font-size: 1rem; 
+        font-weight: 700; 
+        margin-bottom: 15px; 
+        color: var(--primary-color); 
+    }
+ 
+    .mega-links { 
+        list-style: none; 
+        padding: 0; 
+        margin: 0; 
+    } 
+    
+    .mega-links li { 
+        margin-bottom: 9px; 
+    } 
+    
+    .mega-links a { 
+        color: black; 
+        text-decoration: none; 
+        font-size: 0.95rem; 
+        transition: color 0.2s ease, padding-left 0.2s ease; 
+    }
+    
+    .mega-links a:hover { 
+        color: var(--primary-color); 
+        padding-left: 5px; 
+    }
+
+    /*Smartphone*/
+    @media (max-width: 767.98px) {
+
+    .dropdown-submenu > .dropdown-menu {
+        position: static;
+        width: 100%;
+        min-width: 0;
+        margin: 0;
+        padding-left: 20px;
+        box-shadow: none;
+        border-radius: 0;
+        transform: none;
+        opacity: 1;
+        visibility: visible;
+        display: none;
+    }
+
+    .dropdown-submenu > .dropdown-menu.show {
+        display: block;
+    }
+}
+
+
+/*Hero*/
+.hero-image {
+    max-width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-text {
+    padding: 4rem;
+}
+
+/*Subsections*/
+
+.section-text {
+    padding: 4rem;
+}
+
+.section-image {
+    max-width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+/*Accent Box*/
+.accentbox {
+    background-color: var(--accent-color);
+}
+
+/*Blue Text*/
+.txtblue {
+    color: var(--primary-color);
+}
+
+/*Buttons*/
+.btn-custom {
+    background-color:var(--primary-color);
+    color: white;
+    padding: 10px 20px;
+    border: 2px solid var(--primary-color);
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+/*Cards*/
+.card {
+    background-color: var(--accent-color);
+    border: none;
+    border-radius: 0;
+    height: 100%;
+}
+
+.card-body{
+    padding: 1rem;
+}
+
+.card-footer{
+    background-color: var(--primary-color);
+}
+
+.card-link{
+    color:white;
+    text-decoration: none; 
+}
+.card-link:hover { 
+        padding-left: 25px; 
+    }
+
+.card-icon{
+    font-size: 60px;
+    padding: 1rem;
+    color: var(--primary-color);
+}

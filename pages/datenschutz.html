@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mattis Göbelbecker Anlagenbau und Gebäudetechnik</title>
+
+    <!--Favicon-->
+    <link rel="icon" type="image/x-icon" href="../images/favicon.png">
+
+    <!--link css from AOS (swipe animations)-->
+   <!-- <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"> -->
+
+    <!-- link Bootsrtap css (predefined CSS with 12-grid)-->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <!--link bootstrap icons (predefined icons)-->
+    <link rel="stylesheet" href="https://icons.getbootstrap.com/assets/font/bootstrap-icons.min.css">
+
+    <!-- link my css (individualization to bootstrap css)-->
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+<!--HEADER-->
+<header>
+
+    <!-- OBERER INFOBEREICH -->
+    <div class="top-header">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center">
+
+                <!-- LOGO -->
+                <a href="../index.html">
+                    <img src="../images/logo.png" alt="MAG Anlagenbau & Gebäudetechnik" class="logo">
+                </a>
+
+                <!-- KONTAKTINFORMATIONEN -->
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div>
+                            <i class="bi bi-telephone contact-icon"></i>
+                            <strong class="contact-title">Telefon</strong><br>
+                            +49 175 9107280
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div>
+                            <i class="bi bi-geo-alt contact-icon"></i>
+                            <strong class="contact-title">Adresse</strong><br>
+                            Kirchbergstraße 10<br>
+                            D-76706 Dettenheim
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</header>
+
+
+<!-- NAVIGATION -->
+<nav class="navbar navbar-expand-md navbar-dark main-navbar sticky-top">
+    <div class="container">
+
+        <!-- HAMBURGER -->
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#MyNav"
+            aria-controls="MyNav"
+        ><i class="bi bi-list"></i>
+        </button>
+
+        <!-- NAVIGATIONSELEMENTE -->
+        <div class="collapse navbar-collapse" id="MyNav">
+            <ul class="navbar-nav">
+
+                <!--Start-->
+                <li class="nav-item">
+                    <a class="nav-link " href="../index.html">START</a>
+                </li>
+
+                <!--Leistungen-->
+                <li class="nav-item dropdown mega-dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="leistungenDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">LEISTUNGEN</a>
+
+                    <!-- Mega Dropdown -->
+                    <div class="dropdown-menu mega-menu" aria-labelledby="leistungenDropdown">
+                        <div class="container">
+                            <div class="row g-4">
+                                <!--Spalte 1-->
+                                <div class="col-md-4">
+                                    <h5 class="mega-title">MONTAGELEISTUNGEN</h5>
+                                    <ul class="mega-links">
+                                        <li>
+                                            <a href="services/waermepumpe.html">Wärmepumpen</a>
+                                        </li>
+                                        <li>
+                                            <a href="services/photovoltaik.html">Photovoltaik</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <!--Spalte 2-->
+                                <div class="col-md-4">
+                                    <h5 class="mega-title">SERVICELEISTUNGEN</h5>
+                                    <ul class="mega-links">
+                                        <li>
+                                            <a href="services/instandhaltung.html">Instandhaltung</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <!--Spalte 3-->
+                                <div class="col-md-4">
+                                    <h5 class="mega-title">PLANUNGSKOOPERATION</h5>
+                                    <ul class="mega-links">
+                                        <li>
+                                            <a href="services/unterstuetzung.html">Projektunterstützung</a>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <!--Über mich-->
+                <li class="nav-item">
+                    <a class="nav-link " href="uebermich.html">ÜBER MICH</a>
+                </li>
+
+                <!--Kontakt-->
+                <li class="nav-item">
+                    <a class="nav-link " href="kontakt.html">KONTAKT</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!--MAIN-->
+<main>
+    <section class="section">
+        <div class="section-text">
+            <h1>Datenschutzerklärung</h1>
+            <p>In dieser Datenschutzerklärung informieren wir Sie über die Verarbeitung personenbezogener Daten bei der Nutzung dieser Website.</p>
+
+            <p>
+                <b>Verantwortlicher</b><br>
+                Verantwortlich für die Datenverarbeitung ist<br>
+                Mattis Göbelbecker<br>
+                Kirchbergstr. 10<br>
+                76706 Dettenheim<br>
+                Deutschland<br>
+                +49 175 9107280<br>
+                mg-ag@gmx.de
+            </p>
+        </div>
+    </section>
+
+
+
+
+</main>
+
+<!--FOOTER-->
+<footer class="bg-dark text-white py-5">
+    <div class="container">
+        <div class="row g-4">
+            <!-- Anschrift -->
+            <div class="col-12 col-md-6 col-lg-3">
+                <h5 class="mb-3">
+                    Anschrift
+                </h5>
+                <p class="mb-0">
+                    Mattis Göbelbecker <br>
+                    Anlagenbau und Gebäudetechnik<br>
+                    <br>
+                    Kirchbergstraße 10<br>
+                    76706 Dettenheim<br>
+                    Deutschland
+                </p>
+            </div>
+            <!-- Kontakt -->
+            <div class="col-12 col-md-6 col-lg-3">
+                <h5 class="mb-3">
+                    Kontakt
+                </h5>
+                <p class="mb-2">
+                    <i class="bi bi-telephone me-2"></i>
+                    +49 175 9107280
+                </p>
+                <p class="mb-0">
+                    <i class="bi bi-envelope me-2"></i>
+                    mg-ag@gmx.de
+                </p>
+                <!--Instagram, LinkedIn, etc.-->
+            </div>
+            <!-- Geschäftszeiten -->
+            <div class="col-12 col-md-6 col-lg-3">
+                <h5 class="mb-3">
+                    Geschäftszeiten
+                </h5>
+                <p class="mb-0">
+                    Montag - Freitag<br>
+                    08:00 - 13:00 Uhr<br>
+                    14:00 - 17:00 Uhr<br>
+                    <br>
+                    Samstag - Sonntag<br>
+                    Geschlossen
+                </p>
+            </div>
+            <!-- Impressum / Datenschutz -->
+            <div class="col-12 col-md-6 col-lg-3">
+                <h5 class="mb-3">
+                    Rechtliches
+                </h5>
+                <p class="mb-2">
+                    Informationen zum Unternehmen
+                    sowie rechtliche Hinweise finden Sie
+                    in folgenden Bereichen:
+                </p>
+                <a
+                    href="impressum.html"
+                    class="text-white text-decoration-none d-block mb-2">
+                    Impressum
+                </a>
+                <a
+                    href="datenschutz.html"
+                    class="text-white text-decoration-none d-block">
+                    Datenschutz
+                </a>
+            </div>
+        </div>
+        <!-- Trennlinie -->
+        <hr class="my-4">
+        <!-- Copyright -->
+        <div class="text-center">
+            <p class="mb-0">
+                © 2026 Mattis Göbelbecker Anlagenbau und Gebäudetechnik - Alle Rechte vorbehalten.
+            </p>
+        </div>
+    </div>
+</footer>
+
+<!-- link bootstrap java skript (bootstrap java script for pre-defined actions)-->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+<!-- link my java skript (java script for pre-defined actions)-->
+<script src="../js/script.js"></script>
+
+</body>
+</html>
